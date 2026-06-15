@@ -1,0 +1,29 @@
+### 1 添加学生（使用英文班级名，解决400）
+POST http://localhost:8081/student/add
+Content-Type: application/json
+
+{"studentNo":"2025001","name":"张三","clazz":"jiSuanJi1Ban","enrollYear":2025}
+
+### 2 添加课程
+POST http://localhost:8082/course/add
+Content-Type: application/json
+
+{"courseNo":"C001","name":"SpringBoot","teacher":"MrWang","credit":4,"hours":64}
+
+### 3 添加成绩
+POST http://localhost:8083/score/add
+Content-Type: application/json
+
+{"studentNo":"2025001","courseNo":"C001","score":95}
+
+### 4 课程统计
+GET http://localhost:8084/statistics/course/C001
+
+### 5 学生统计
+GET http://localhost:8084/statistics/student/2025001
+
+### 6 课程排名
+GET http://localhost:8084/statistics/rank/course/C001
+
+### 7 班级排名
+GET http://localhost:8084/statistics/rank/class/jiSuanJi1Ban
